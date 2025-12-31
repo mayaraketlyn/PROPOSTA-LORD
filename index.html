@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Proposta Comercial | Identidade Digital</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary-purple: #8a2be2; /* Roxo do seu portfólio */
+            --accent-purple: #4b0082;
+            --bg-dark: #050505;
+            --card-bg: #0f0f0f;
+            --text-main: #ffffff;
+            --text-muted: #a0a0a0;
+            --gradient: linear-gradient(135deg, #8a2be2 0%, #4b0082 100%);
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Poppins', sans-serif; }
+
+        body { background-color: var(--bg-dark); color: var(--text-main); }
+
+        .container { max-width: 900px; margin: auto; padding: 40px 20px; }
+
+        /* HEADER / HERO ESTILO PORTFÓLIO */
+        .hero {
+            text-align: center;
+            padding: 80px 20px;
+            background: radial-gradient(circle at top, #2b0a4d 0%, #050505 70%);
+            border-bottom: 2px solid var(--primary-purple);
+            border-radius: 0 0 50px 50px;
+            margin-bottom: 50px;
+            box-shadow: 0 10px 30px rgba(138, 43, 226, 0.2);
+        }
+
+        .hero h1 { font-size: 38px; font-weight: 700; letter-spacing: -1px; }
+        .hero h1 span { color: var(--primary-purple); text-shadow: 0 0 15px rgba(138, 43, 226, 0.6); }
+        .hero p { color: var(--text-muted); font-size: 16px; margin-top: 10px; }
+
+        /* SEÇÕES */
+        section { 
+            margin-bottom: 35px; 
+            padding: 30px; 
+            background: var(--card-bg); 
+            border-radius: 20px; 
+            border: 1px solid #1a1a1a;
+            transition: 0.3s;
+        }
+        section:hover { border-color: var(--primary-purple); }
+
+        h2 { color: #fff; font-size: 24px; margin-bottom: 20px; display: flex; align-items: center; }
+        h2::before { content: ''; width: 6px; height: 24px; background: var(--primary-purple); margin-right: 15px; border-radius: 10px; }
+
+        /* GRID DE ESCOPO */
+        .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+        .item { padding: 10px; }
+        ul { list-style: none; }
+        li { color: var(--text-muted); font-size: 14px; margin-bottom: 12px; display: flex; align-items: center; }
+        li::before { content: '★'; color: var(--primary-purple); margin-right: 10px; font-size: 12px; }
+
+        /* INVESTIMENTO */
+        .price-card {
+            background: var(--gradient);
+            padding: 40px;
+            border-radius: 25px;
+            text-align: center;
+            margin: 40px 0;
+            box-shadow: 0 15px 35px rgba(138, 43, 226, 0.3);
+        }
+        .price-card h3 { font-size: 52px; font-weight: 800; color: #fff; }
+        .price-card p { opacity: 0.8; font-weight: 300; }
+
+        /* ASSINATURA */
+        .signature-box { background: #000; padding: 40px; border-radius: 25px; border: 2px solid #1a1a1a; }
+        input {
+            width: 100%;
+            padding: 15px;
+            margin: 15px 0;
+            background: #111;
+            border: 1px solid #222;
+            color: #fff;
+            border-radius: 12px;
+            outline: none;
+            transition: 0.3s;
+        }
+        input:focus { border-color: var(--primary-purple); box-shadow: 0 0 10px rgba(138, 43, 226, 0.4); }
+        
+        .btn-send {
+            width: 100%;
+            padding: 20px;
+            background: var(--gradient);
+            color: #fff;
+            border: none;
+            border-radius: 15px;
+            font-weight: 700;
+            text-transform: uppercase;
+            cursor: pointer;
+            font-size: 16px;
+            transition: 0.4s;
+            margin-top: 20px;
+        }
+        .btn-send:hover { transform: translateY(-3px); box-shadow: 0 10px 20px rgba(138, 43, 226, 0.5); filter: brightness(1.1); }
+
+        footer { text-align: center; padding: 50px; color: #333; font-size: 12px; letter-spacing: 1px; }
+
+        @media (max-width: 600px) { .grid { grid-template-columns: 1fr; } }
+    </style>
+</head>
+<body>
+
+    <div class="hero">
+        <h1>PROPOSTA <span>EXCLUSIVA</span></h1>
+        <p>Projeto de Presença Digital & Performance</p>
+    </div>
+
+    <div class="container">
+        <section>
+            <h2>Objetivo do Projeto</h2>
+            <p style="color: var(--text-muted);">Desenvolvimento de uma interface de alta conversão, utilizando as cores da sua marca para gerar autoridade e confiança. Foco total em velocidade e experiência do usuário (UX).</p>
+        </section>
+
+     <section>
+    <h2>Por que este investimento vale a pena?</h2>
+    <div class="grid">
+        <div class="item">
+            <ul>
+                <li><strong>Layout 100% Responsivo:</strong> Captura clientes em qualquer dispositivo, garantindo que você não perca vendas por um site mal formatado.</li>
+                <li><strong>Central do Assinante:</strong> Reduz drasticamente o custo operacional. Menos ligações no suporte para pedir 2ª via de boleto.</li>
+                <li><strong>Suporte Digital Ágil:</strong> Atendimento instantâneo via WhatsApp, aumentando a taxa de conversão de novos planos.</li>
+            </ul>
+        </div>
+        <div class="item">
+            <ul>
+                <li><strong>Teste de Velocidade:</strong> Gera autoridade e confiança. O cliente prova a qualidade da sua entrega dentro do seu próprio site.</li>
+                <li><strong>Promessa de Pagamento:</strong> Automação que retém o cliente. O sinal volta na hora, mantendo a satisfação sem intervenção humana.</li>
+                <li><strong>SEO Local Estratégico:</strong> Estar no topo do Google é como ter um outdoor gratuito na avenida mais movimentada da cidade.</li>
+            </ul>
+        </div>
+    </div>
+    <p style="margin-top: 20px; color: var(--text-muted); font-size: 14px; line-height: 1.6;">
+        <em>* Este projeto se paga ao automatizar processos que hoje consomem o tempo da sua equipe e ao garantir que cada novo visitante tenha uma experiência premium.</em>
+    </p>
+</section>
+<section>
+            <h2>Gestão & Evolução Digital</h2>
+            <div class="grid">
+                <div class="item">
+                    <ul>
+                        <li><strong>Suporte Técnico Prioritário:</strong> Alterações de banners, avisos e planos em tempo real.</li>
+                        <li><strong>Hospedagem Premium:</strong> Servidor de alta performance incluso para garantir 99.9% online.</li>
+                    </ul>
+                </div>
+                <div class="item">
+                    <ul>
+                        <li><strong>Segurança & Backups:</strong> Monitoramento contra invasões e cópias de segurança semanais.</li>
+                        <li><strong>SEO Contínuo:</strong> Relatórios e ajustes mensais para manter a Lord Fibra no topo do Google.</li>
+                    </ul>
+                </div>
+            </div>
+            <p style="margin-top: 15px; color: var(--primary-purple); font-weight: 600;">
+                Investimento Mensal: R$ 400,00
+            </p>
+        </section>
+
+        <div class="price-card">
+            <p>Implementação do Projeto</p>
+            <h3>R$ 1.800,00</h3>
+            <p style="margin-top: 10px; font-size: 18px;">+ R$ 400,00 / mês (Gestão Completa)</p>
+            <p style="font-size: 14px; margin-top: 20px;">Entrega prevista em 7-10 dias úteis</p>
+        </div>
+       
+
+        <section class="signature-box">
+            <h2>Aceite Digital</h2>
+            <form id="signForm">
+                <input type="text" id="client" placeholder="Nome Completo ou Empresa" required>
+                <input type="text" id="doc" placeholder="CPF / CNPJ para contrato" required>
+                <button type="submit" class="btn-send">Assinar e Finalizar via WhatsApp</button>
+            </form>
+        </section>
+    </div>
+
+    <footer>
+        © 2025 • Criado com Paixão por Mayara Ketelyn • Web & Design
+    </footer>
+
+    <script>
+        document.getElementById('signForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            const cliente = document.getElementById('client').value;
+            const documento = document.getElementById('doc').value;
+            const data = new Date().toLocaleDateString('pt-BR');
+            
+            const msg = `*ACEITE DIGITAL DE PROPOSTA*%0A%0A` +
+                        `*Identidade:* ${cliente}%0A` +
+                        `*Doc:* ${documento}%0A` +
+                        `*Data:* ${data}%0A%0A` +
+                        `Confirmo o aceite da proposta de desenvolvimento web no valor de R$ 1.800,00.`;
+
+            window.open(`https://wa.me/551199624683?text=${msg}`, '_blank');
+        });
+    </script>
+</body>
+</html>
